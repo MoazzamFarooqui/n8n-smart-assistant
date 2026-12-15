@@ -15,7 +15,6 @@ An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-
 * [Project Overview](#project-overview)
 * [Features](#features)
 * [How the AI Pipeline Works](#how-the-ai-pipeline-works)
-* [Architecture](#architecture)
 * [Prerequisites](#prerequisites)
 * [Installation](#installation)
 * [Environment Variables](#environment-variables)
@@ -120,15 +119,6 @@ Describe what you want, for example *"When the webhook is triggered, send an ema
 ```
 
 Every stage reports its own status and duration, so you can see exactly where time is spent. The workflow and its executions are saved to MySQL.
-
----
-
-# Architecture
-
-```
-<img width="576" height="741" alt="image" src="https://github.com/user-attachments/assets/d2eec4a0-e030-48b5-93cd-91034fc78d61" />
-
-```
 
 ---
 
