@@ -126,7 +126,7 @@ Every stage reports its own status and duration, so you can see exactly where ti
 # Architecture
 
 ```
-<img width="576" height="741" alt="image" src="https://github.com/user-attachments/assets/09396956-1cff-42eb-9e42-c0de7eac5bff" />
+<img width="576" height="741" alt="image" src="https://github.com/user-attachments/assets/d2eec4a0-e030-48b5-93cd-91034fc78d61" />
 
 ```
 
