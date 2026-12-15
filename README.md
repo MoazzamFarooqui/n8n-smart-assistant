@@ -370,8 +370,6 @@ curl -X POST http://localhost:3001/api/auth/register \
 | `npm run verify:phase5` | Workflow management (list, detail, re-run, toggle, delete, ownership) |
 | `npm run load:test` | Concurrent health and auth load probe |
 
-Step-by-step manual guides: [Phase 3](docs/PHASE3-VERIFICATION.md) · [Phase 4](docs/PHASE4-VERIFICATION.md) · [Phase 5](docs/PHASE5-VERIFICATION.md) · [Full-stack guide](VERIFY.md)
-
 > The verify scripts run against a live server, Gemini, and n8n, so start all of them first.
 
 CI runs automatically on every push and pull request (`.github/workflows/ci.yml`): install, backend typecheck, and frontend build.
