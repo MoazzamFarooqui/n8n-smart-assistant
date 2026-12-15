@@ -125,17 +125,9 @@ Every stage reports its own status and duration, so you can see exactly where ti
 
 # Architecture
 
-```text
-┌────────────────────┐        ┌─────────────────────────┐        ┌────────────────┐
-│  React + Vite      │  HTTP  │  Express + TypeScript   │  REST  │  n8n instance  │
-│  (n8n Mini UI)     │ ─────► │  JWT · Zod · Rate limit │ ─────► │  :5678         │
-│  :5173             │        │  :3001                  │        └────────────────┘
-└────────────────────┘        │                         │        ┌────────────────┐
-                              │                         │ ─────► │ Google Gemini  │
-                              │                         │        └────────────────┘
-                              │                         │        ┌────────────────┐
-                              │                         │ ─────► │ MySQL 8        │
-                              └─────────────────────────┘        └────────────────┘
+```
+<img width="576" height="741" alt="image" src="https://github.com/user-attachments/assets/09396956-1cff-42eb-9e42-c0de7eac5bff" />
+
 ```
 
 ---
