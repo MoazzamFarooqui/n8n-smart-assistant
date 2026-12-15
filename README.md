@@ -23,7 +23,6 @@ An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-
 * [Running the Application](#running-the-application)
 * [Running with Docker](#running-with-docker)
 * [Usage Guide](#usage-guide)
-* [Screenshots](#screenshots)
 * [API Reference](#api-reference)
 * [Testing and Verification](#testing-and-verification)
 * [Project Structure](#project-structure)
