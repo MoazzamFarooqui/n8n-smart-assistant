@@ -4,7 +4,31 @@
 
 ### Learn n8n. Build with AI. Deploy in one prompt.
 
-An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-English sentence into a **generated, validated, security-audited, deployed and executed** n8n workflow in a single click.
+**An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-English sentence into a generated, validated, security-audited, deployed and executed n8n workflow in a single click.**
+
+</div>
+
+---
+
+## Badges
+
+<div align="center">
+
+![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![JWT](https://img.shields.io/badge/Auth-JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 </div>
 
@@ -15,6 +39,7 @@ An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-
 * [Project Overview](#project-overview)
 * [Features](#features)
 * [How the AI Pipeline Works](#how-the-ai-pipeline-works)
+* [Architecture](#architecture)
 * [Prerequisites](#prerequisites)
 * [Installation](#installation)
 * [Environment Variables](#environment-variables)
@@ -22,6 +47,7 @@ An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-
 * [Running the Application](#running-the-application)
 * [Running with Docker](#running-with-docker)
 * [Usage Guide](#usage-guide)
+* [Screenshots](#screenshots)
 * [API Reference](#api-reference)
 * [Testing and Verification](#testing-and-verification)
 * [Project Structure](#project-structure)
@@ -36,33 +62,25 @@ An AI-powered full-stack platform that teaches n8n from zero, and turns a plain-
 
 # Project Overview
 
-n8n is a powerful automation tool, but for beginners the learning curve is steep: dozens of nodes, JSON workflows, credentials, and cryptic error messages. Building even a simple automation takes time, trial and error.
-
-**n8n Smart Assistant** removes that friction. It is a mobile-first learning companion **and** an AI automation builder, made of three parts:
-
-* **A React frontend** (n8n Mini) with a library of nodes, integrations, workflow templates, lessons, and an AI mentor.
-* **An Express + TypeScript backend** that talks to Google Gemini for AI features and to the n8n REST API for real workflow control.
-* **A MySQL database** that stores users, workflows, execution history, chat sessions, and per-user credentials.
-
-Describe what you want, for example *"When the webhook is triggered, send an email through Gmail with the subject Automation Alert"*, and the platform generates the workflow, checks it, audits it for risks, deploys it to your n8n instance, runs it, and shows you the result. If a run fails, the real n8n error is translated into plain English with suggested fixes.
+n8n is a great automation tool, but it is hard for beginners. There are many nodes, the workflows are written in JSON, and the error messages are confusing. This project makes it easy. You can learn n8n step by step, or just type what you want in simple English and the app builds the workflow, checks it, deploys it to n8n and runs it for you. If something fails, the error is explained in plain English with tips to fix it.
 
 ---
 
 # Features
 
 ### Learn n8n
-* Library of **21 nodes** explained in simple language (Webhook, HTTP Request, Gmail, Google Sheets, Set, Merge, Switch, If, Code, Schedule Trigger, Slack, Discord, WhatsApp, AI Agent, Gemini and more)
+* Library of 21 nodes explained in simple language (Webhook, HTTP Request, Gmail, Google Sheets, Set, Merge, Switch, If, Code, Schedule Trigger, Slack, Discord, WhatsApp, AI Agent, Gemini and more)
 * **6+ integration guides** with step-by-step connection instructions
 * **14 real project workflow templates**
 * **22 bite-sized lessons and articles**
 * Roadmap, business ideas, career guide, and latest n8n features
-* Built-in **AI Mentor** chatbot with saved chat history
+* Built-in AI Mentor chatbot with saved chat history
 
 ### Build with AI
 * **One prompt to a running workflow**: generate, validate, audit, deploy, and execute in one API call
 * Stage-by-stage progress with timing for every step
-* Advisory **validation** and **security audit** reports for every generated workflow
-* Automatic **error analysis** in plain English when a run fails
+* Advisory validation and security audit reports for every generated workflow
+* Automatic error analysis in plain English when a run fails
 * Workflow sanitizing so AI-generated JSON actually runs (normalized Set nodes, unique webhook paths, stable response mode)
 
 ### AI Tools (powered by Gemini)
@@ -79,7 +97,7 @@ Describe what you want, for example *"When the webhook is triggered, send an ema
 * Full execution history with n8n execution IDs and AI error analysis
 
 ### Credential Management
-* Per-user credential vault for **WhatsApp, Discord, Slack, Email (SMTP), Gmail, Google Sheets, Google Calendar, Google Drive, and Google Docs**
+* Per-user credential vault for WhatsApp, Discord, Slack, Email (SMTP), Gmail, Google Sheets, Google Calendar, Google Drive, and Google Docs
 * **One-click Google OAuth**: a single consent screen links Calendar, Drive, and Docs together
 * Credentials are auto-detected from the generated workflow and injected at deploy time
 * Connect, update, reconnect, and remove from the Account page
@@ -122,12 +140,28 @@ Every stage reports its own status and duration, so you can see exactly where ti
 
 ---
 
+# Architecture
+
+```text
+┌────────────────────┐        ┌─────────────────────────┐        ┌────────────────┐
+│  React + Vite      │  HTTP  │  Express + TypeScript   │  REST  │  n8n instance  │
+│  (n8n Mini UI)     │ ─────► │  JWT · Zod · Rate limit │ ─────► │  :5678         │
+│  :5173             │        │  :3001                  │        └────────────────┘
+└────────────────────┘        │                         │        ┌────────────────┐
+                              │                         │ ─────► │ Google Gemini  │
+                              │                         │        └────────────────┘
+                              │                         │        ┌────────────────┐
+                              │                         │ ─────► │ MySQL 8        │
+                              └─────────────────────────┘        └────────────────┘
+```
+---
+
 # Prerequisites
 
 * **Node.js 20** or higher
 * **MySQL 8** (or use the provided Docker Compose setup)
-* **n8n** running locally (`npx n8n`) or via Docker, with an **API key** created in n8n settings
-* A **Google Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey)
+* **n8n** running locally (`npx n8n`) or via Docker, with an API key created in n8n settings
+* A Google Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey)
 * **Docker Desktop** (optional, for the containerized setup)
 * A Google Cloud OAuth client (optional, only for Gmail / Sheets / Calendar / Drive / Docs connections)
 
@@ -209,24 +243,22 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 VITE_API_URL=http://localhost:3001/api
 ```
 
-> Never commit `.env` files, API keys, or secrets. Only `.env.example` with placeholder values belongs in the repository.
-
 ---
 
 # Google OAuth Setup
 
-Only needed if you want to connect **Gmail, Google Sheets, Google Calendar, Google Drive, or Google Docs**.
+Only needed if you want to connect Gmail, Google Sheets, Google Calendar, Google Drive, or Google Docs.
 
-1. Open the [Google Cloud Console](https://console.cloud.google.com/) and create an **OAuth 2.0 Client ID** (Web application).
+1. Open the [Google Cloud Console](https://console.cloud.google.com/) and create an OAuth 2.0 Client ID (Web application).
 2. Enable the Gmail, Sheets, Calendar, Drive, and Docs APIs for your project.
-3. Add this **Authorized redirect URI**:
+3. Add this authorized redirect URI:
 
 ```text
 http://localhost:3001/api/credentials/oauth/google/callback
 ```
 
 4. Put the client ID and secret in `.env` as `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`, then restart the backend.
-5. In the app, go to **Account → Manage credentials** and tap **Connect Google**. One consent screen links Calendar, Drive, and Docs together.
+5. In the app, go to Account → Manage credentials and tap Connect Google. One consent screen links Calendar, Drive, and Docs together.
 
 ---
 
@@ -274,7 +306,7 @@ Start Docker Desktop first, then from the project root:
 docker compose up --build -d
 ```
 
-This starts **MySQL 8**, **n8n**, and the **backend** (migrations run automatically on startup). The frontend has its own Dockerfile in `frontend/`.
+This starts MySQL 8, n8n, and the backend (migrations run automatically on startup). The frontend has its own Dockerfile in `frontend/`.
 
 ```bash
 docker ps                      # check containers
@@ -288,7 +320,7 @@ docker compose down            # stop everything
 
 ### Home
 * Search across nodes, integrations, workflows, and lessons
-* Jump to **Build with AI**, **My Workflows**, or **AI Tools**
+* Jump to Build with AI, My Workflows, or AI Tools
 * Explore nodes, integrations, workflow templates, and lessons
 
 ### Nodes
@@ -298,7 +330,7 @@ docker compose down            # stop everything
 ### Build with AI
 * Describe your automation in plain English
 * Watch each pipeline stage complete with its timing
-* Expand **Security audit**, **Validation**, and **Execution output** details
+* Expand Security audit, Validation, and Execution output details
 * Jump to the workflow in n8n, open My Workflows, or build another
 
 ### My Workflows
@@ -315,10 +347,64 @@ docker compose down            # stop everything
 
 ---
 
+# Screenshots
+
+## Home
+
+<img width="987" height="630" alt="WhatsApp Image 2026-12-15 at 11 16 58 PM" src="https://github.com/user-attachments/assets/3adc253b-0df0-48ec-9caa-4b86b247870f" />
+<img width="978" height="622" alt="WhatsApp Image 2026-12-15 at 11 16 59 PM" src="https://github.com/user-attachments/assets/b73d6a5e-105a-495e-ba5e-055b1e6cd4d2" />
+
+---
+
+## Nodes Library
+
+<img width="967" height="902" alt="WhatsApp Image 2026-12-15 at 11 16 59 PM (1)" src="https://github.com/user-attachments/assets/d83300e9-d013-4ef4-bff9-58d344eceddc" />
+<img width="965" height="907" alt="WhatsApp Image 2026-12-15 at 11 17 00 PM" src="https://github.com/user-attachments/assets/94d62a0d-a16b-4d10-8e68-3f976a08f385" />
+
+---
+
+## Build with AI: Slack Workflow
+
+<img width="997" height="915" alt="WhatsApp Image 2026-12-15 at 11 17 17 PM" src="https://github.com/user-attachments/assets/70e55f9f-4d23-4c3b-a08e-1ba50d7539b0" />
+<img width="987" height="702" alt="WhatsApp Image 2026-12-15 at 11 17 17 PM (1)" src="https://github.com/user-attachments/assets/b859d787-8d5d-47a7-bd2d-eff7d29f394a" />
+
+---
+
+## Build with AI: Gmail Workflow
+
+<img width="983" height="908" alt="WhatsApp Image 2026-12-15 at 11 17 19 PM" src="https://github.com/user-attachments/assets/3f0e8147-7588-41f7-befa-70345e5bc33b" />
+<img width="971" height="632" alt="WhatsApp Image 2026-12-15 at 11 17 19 PM (1)" src="https://github.com/user-attachments/assets/5a5d3d94-b12c-4941-beb1-b8874a3e5815" />
+
+
+## Workflows Deployed in n8n
+
+<img width="1048" height="893" alt="WhatsApp Image 2026-12-15 at 11 17 18 PM" src="https://github.com/user-attachments/assets/169f35a7-1e2a-46d8-ae19-06bc5e319be5" />
+
+---
+
+## My Workflows
+
+<img width="982" height="768" alt="WhatsApp Image 2026-12-15 at 11 17 19 PM" src="https://github.com/user-attachments/assets/f1d5ab72-ec3b-49eb-acb5-b926258ee2cb" />
+
+---
+
+## AI Tools
+
+<img width="956" height="900" alt="WhatsApp Image 2026-12-15 at 11 17 20 PM" src="https://github.com/user-attachments/assets/23d682ad-533c-48d8-a90c-84e881162e91" />
+
+---
+
+## Account and Credentials
+
+<img width="990" height="901" alt="WhatsApp Image 2026-12-15 at 11 17 20 PM (1)" src="https://github.com/user-attachments/assets/8e3cd796-9fe1-407b-b4b5-29f587c86634" />
+<img width="887" height="781" alt="WhatsApp Image 2026-12-15 at 11 17 21 PM" src="https://github.com/user-attachments/assets/41f597cc-e4ce-4428-b023-8742379030e5" />
+<img width="1425" height="755" alt="WhatsApp Image 2026-12-15 at 11 17 21 PM (1)" src="https://github.com/user-attachments/assets/1f0da552-81e1-4f01-b247-29c6d3b49ed5" />
+
+---
+
 # API Reference
 
 All endpoints (except health and register/login) require a JWT token: `Authorization: Bearer <token>`.
-Full interactive documentation is available at **`/api/docs`**.
 
 | Area | Endpoints |
 |------|-----------|
@@ -424,7 +510,7 @@ n8n-smart-assistant/
 | n8n endpoints return 502/503 | Start n8n, check `N8N_API_KEY`, restart the backend |
 | Execute returns 409 | The workflow is not active, so activate it first |
 | Pipeline 429 at "generate" | Gemini free-tier rate limit. Wait and retry; fallback models are automatic |
-| Pipeline `status: "failed"` with a credential error | Not a bug. Connect the app under **Account → Credentials** or read `errorAnalysis` |
+| Pipeline `status: "failed"` with a credential error | Not a bug. Connect the app under Account → Credentials or read `errorAnalysis` |
 | Re-execute returns 404 | The workflow was deleted from n8n manually, so generate it again |
 | Google connect does nothing | Set `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` and add the redirect URI |
 
@@ -435,7 +521,7 @@ n8n-smart-assistant/
 1. Fork the repository.
 2. Create a feature branch.
 3. Make your changes.
-4. Test the application (`npm run build` and the verify scripts).
+4. Test the application.
 5. Submit a Pull Request.
 
 ---
@@ -451,4 +537,24 @@ This project is licensed under the MIT License.
 If you encounter any issues or have suggestions, feel free to open an issue in this repository.
 
 ---
+
+# Created By
+
+<p align="center">
+  <a href="https://github.com/MoazzamFarooqui">
+    <img src="https://img.shields.io/badge/Moazzam%20Farooqui-181717?style=for-the-badge&logo=github" alt="Moazzam Farooqui" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/FALAKNAZMALICK">
+    <img src="https://img.shields.io/badge/Falak%20Naz-181717?style=for-the-badge&logo=github" alt="Falak Naz" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/aleenashakil-dev">
+    <img src="https://img.shields.io/badge/Musfirah%20Shakil-181717?style=for-the-badge&logo=github" alt="Musfirah Shakil" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/HammadShahid-13">
+    <img src="https://img.shields.io/badge/Hammad%20Shahid-181717?style=for-the-badge&logo=github" alt="Hammad Shahid" />
+  </a>
+</p>
 
