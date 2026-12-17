@@ -8,9 +8,6 @@
 
 </div>
 
----
-
-## Badges
 
 <div align="center">
 
